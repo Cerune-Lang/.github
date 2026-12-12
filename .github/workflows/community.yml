@@ -1,0 +1,24 @@
+name: Community files
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: List public repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate 'orgs/Cerune-Lang/repos?type=public&per_page=100' --jq '.[].name' > "$RUNNER_TEMP/projects.txt"
+      - name: Check projects, translations and forms
+        run: /usr/bin/python3 scripts/check-community.py "$RUNNER_TEMP/projects.txt"

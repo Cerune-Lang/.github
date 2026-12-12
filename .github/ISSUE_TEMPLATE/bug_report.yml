@@ -32,7 +32,7 @@ body:
     id: environment
     attributes:
       label: "環境 / Environment"
-      description: "バージョンまたはコミット、OS、ツール等 / Version or commit, OS, tools, etc."
+      description: "各リポジトリの版またはコミット、OS・CPU、関連ツールの版 / Version or commit of each project, OS, CPU and relevant tool versions"
   - type: textarea
     id: context
     attributes:

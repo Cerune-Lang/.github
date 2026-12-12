@@ -13,6 +13,8 @@
 - [ ] 対象プロジェクトの開発方針を確認した / Checked the project's contribution guidelines
 - [ ] 必要に応じてテスト・文書（日英）を更新した / Updated tests and documentation (Japanese and English where applicable)
 
-## 関連Issue / Related issues
+## 関連する変更・Issue / Related changes and issues
+
+<!-- 他のリポジトリに依存する場合は、検証した版と適用順を記載 / For cross-repository changes, include the tested revisions and application order. -->
 
 <!-- Closes #123, Related to #456 など（任意） / Optional -->
