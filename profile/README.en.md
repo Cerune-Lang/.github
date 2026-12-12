@@ -14,7 +14,7 @@ Cerune is an experimental programming language that makes IR, MIR, SSA, and gene
 
 | Project | Description |
 | --- | --- |
-| [Cerune](https://github.com/Cerune-Lang/Cerune) | Language, compiler, IR/VM execution |
+| [Cerune](https://github.com/Cerune-Lang/Cerune) | Language, compiler and HIR/MIR/SSA/VM execution |
 | [Tint*](https://github.com/Cerune-Lang/Tint-St) | App for viewing and comparing compiler output |
 | [Sashimi](https://github.com/Cerune-Lang/Sashimi) | x86-64 assembler and ELF/COFF object generation |
 | [LiseOS](https://github.com/Cerune-Lang/LiseOS) | x86-64/QEMU boot experiments with a Cerune kernel |

@@ -27,6 +27,10 @@ You do not need to understand every internal component before contributing. Chec
 - Verification experiments are welcome. Record the target commit, OS and architecture, tools and versions, inputs and seeds (where used), reproduction steps, baselines, results, and verification scope. Do not generalize finite examples into a guarantee for the entire project; record results that contradict a hypothesis or cannot be reproduced as well.
 - Logs and observation artifacts may contain source text or paths. Review them before sharing and share only what is necessary. Avoid committing unintended generated files, secrets, or non-public data.
 
+## Reproducing a result across repositories
+
+For example, if Repolarium reports different change counts, include the Repolarium commit, `cerune --version`, Git and libgit2 versions and file operations needed to reproduce the result. If a small Cerune program reproduces the issue on its own, link the two issues and include that program so reviewers can repeat the check.
+
 ## Pull requests
 
 - Keep changes focused and explain what changed and why.

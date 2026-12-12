@@ -14,7 +14,7 @@ Ceruneは、コンパイル中のIR・MIR・SSAや生成コードを確認でき
 
 | プロジェクト | 内容 |
 | --- | --- |
-| [Cerune](https://github.com/Cerune-Lang/Cerune) | 言語・コンパイラ・IR/VM実行 |
+| [Cerune](https://github.com/Cerune-Lang/Cerune) | 言語・コンパイラ・HIR/MIR/SSA/VM 実行 |
 | [Tint*](https://github.com/Cerune-Lang/Tint-St) | コンパイル結果を表示・比較するアプリ |
 | [Sashimi](https://github.com/Cerune-Lang/Sashimi) | x86-64アセンブラとELF/COFFオブジェクト生成 |
 | [LiseOS](https://github.com/Cerune-Lang/LiseOS) | Cerune製カーネルのx86-64/QEMU起動実験 |

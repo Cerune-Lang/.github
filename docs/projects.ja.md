@@ -8,9 +8,10 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [Cerune](https://github.com/Cerune-Lang/Cerune) | 静的型付け言語。IR/MIR/SSA、複数のコード生成、IR/VM実行 |
+| [Cerune](https://github.com/Cerune-Lang/Cerune) | 静的型付け言語。HIR・MIR・SSA・VM での実行と複数形式のコード生成 |
 | [Sashimi](https://github.com/Cerune-Lang/Sashimi) | x86-64命令、アセンブリ、ELF/COFFオブジェクトの生成 |
 | [Symnexa](https://github.com/Cerune-Lang/Symnexa) | Cerune・Sashimiのオブジェクトを結合する実験的なELF64リンカ |
+| [Repolarium](https://github.com/Cerune-Lang/Repolarium) | 複数の作業ディレクトリでブランチ名と変更件数を読み、Git CLI と libgit2 の結果を照合 |
 | [Tint*](https://github.com/Cerune-Lang/Tint-St) | Ceruneの中間表現・生成コード・実行結果を表示 |
 | [Cerune-vscode](https://github.com/Cerune-Lang/Cerune-vscode) | VS CodeのCerune構文色分け・スニペット |
 
