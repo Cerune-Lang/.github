@@ -22,8 +22,9 @@ def check_diagrams(lang, public):
             raise ValueError(f"Empty diagram: {source}")
         if not image.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"):
             raise ValueError(f"Expected PNG: {image}")
-        guide = f"README{'.en' if lang == 'en' else ''}.md" if chart == "projects" else f"docs/workflows.{lang}.md"
-        if image.name not in Path(guide).read_text(encoding="utf-8"):
+        page = "projects" if chart == "projects" else "workflows"
+        guide = Path(f"docs/{page}.{lang}.md")
+        if f"](diagrams/{image.name})" not in guide.read_text(encoding="utf-8"):
             raise ValueError(f"Missing {image.name} in {guide}")
 
 
