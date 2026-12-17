@@ -27,6 +27,7 @@ Open a project by name for its tools and setup instructions. Run the commands fr
 
 | Repository | Purpose | Try it or test a change |
 | --- | --- | --- |
+| [Ribune](https://github.com/Cerune-Lang/Ribune) | Compile integer expressions to x86-64 with Ribuné, a compiler written in Cerune | Run `cerune project test --manifest Cerune.toml --tests Cerune.test.toml --allow-read .` to check spans and instructions. |
 | [Sashimi](https://github.com/Cerune-Lang/Sashimi) | Encode x86-64 instructions for Cerune and produce assembly, ELF and COFF | Run `cargo run --example typed` to try the instruction API. |
 | [Symnexa](https://github.com/Cerune-Lang/Symnexa) | Link ELF64 objects and check LiseOS boot in an experimental CI job | Check linking with `cargo test`. |
 | [LiseOS](https://github.com/Cerune-Lang/LiseOS) | Boot a kernel written in Cerune using Limine and QEMU | Run `bash scripts/iso.sh` then `bash scripts/smoke-qemu.sh --report`. |
