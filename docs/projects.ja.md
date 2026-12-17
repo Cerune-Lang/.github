@@ -27,6 +27,7 @@
 
 | リポジトリ | 役割 | 試し方・開発時の確認 |
 | --- | --- | --- |
+| [Ribune](https://github.com/Cerune-Lang/Ribune) | Cerune 製のコンパイラ Ribuné で整数式を x86-64 命令に変換 | `cerune project test --manifest Cerune.toml --tests Cerune.test.toml --allow-read .` で式の位置と命令を確認 |
 | [Sashimi](https://github.com/Cerune-Lang/Sashimi) | Cerune が渡す x86-64 命令からアセンブリや ELF・COFF を生成 | `cargo run --example typed` で命令の組立てを試す |
 | [Symnexa](https://github.com/Cerune-Lang/Symnexa) | ELF64 をリンクし、実験用 CI で LiseOS の起動を検査 | `cargo test` でリンク結果を確認 |
 | [LiseOS](https://github.com/Cerune-Lang/LiseOS) | Cerune で書いたカーネルを Limine と QEMU で起動 | `bash scripts/iso.sh`、`bash scripts/smoke-qemu.sh --report` の順に実行 |
