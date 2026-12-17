@@ -29,6 +29,8 @@ You do not need to understand every internal component before contributing. Chec
 
 ## Reproducing a result across repositories
 
+[Working across projects](https://github.com/Cerune-Lang/.github/blob/main/docs/workflows.en.md) illustrates how the projects verify a program and boot a kernel.
+
 For example, if Repolarium reports different change counts, include the Repolarium commit, `cerune --version`, Git and libgit2 versions and file operations needed to reproduce the result. If a small Cerune program reproduces the issue on its own, link the two issues and include that program so reviewers can repeat the check.
 
 ## Pull requests

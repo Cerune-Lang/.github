@@ -1,23 +1,15 @@
-<div align="center">
-
 # Cerune
 
 日本語 | [English](https://github.com/Cerune-Lang/.github/blob/main/profile/README.en.md)
 
-Ceruneは、コンパイル中のIR・MIR・SSAや生成コードを確認できる実験的なプログラミング言語です。言語の開発ツールや、Ceruneで動くプログラムも公開しています。
+Cerune は、ソースの式がどの命令になり、実行時に何が起きたかを追えるプログラミング言語です。
 
-[言語のREADME](https://github.com/Cerune-Lang/Cerune) · [ドキュメントサイト](https://cerune.hokutaka.dev/) · [全プロジェクト](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.ja.md)
+[言語とコンパイラ](https://github.com/Cerune-Lang/Cerune) · [公式サイト](https://cerune.hokutaka.dev/) · [全プロジェクトの使い方](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.ja.md) · [開発の流れ](https://github.com/Cerune-Lang/.github/blob/main/docs/workflows.ja.md)
 
-</div>
+[![公開リポジトリを編集、検証、機械語、計算、アプリ、導入の6分野に分類。図から各プロジェクトの表を開けます。](https://raw.githubusercontent.com/Cerune-Lang/.github/main/docs/diagrams/projects.ja.png)](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.ja.md)
 
-## 主なリポジトリ
-
-| プロジェクト | 内容 |
+| やりたいこと | ここから始める |
 | --- | --- |
-| [Cerune](https://github.com/Cerune-Lang/Cerune) | 言語・コンパイラ・HIR/MIR/SSA/VM 実行 |
-| [Tint*](https://github.com/Cerune-Lang/Tint-St) | コンパイル結果を表示・比較するアプリ |
-| [Sashimi](https://github.com/Cerune-Lang/Sashimi) | x86-64アセンブラとELF/COFFオブジェクト生成 |
-| [LiseOS](https://github.com/Cerune-Lang/LiseOS) | Cerune製カーネルのx86-64/QEMU起動実験 |
-| [Cerune Language Support](https://github.com/Cerune-Lang/Cerune-vscode) | VS Code用の構文色分けとスニペット |
-
-Cisa、Nerune、Quanteliaなどは[プロジェクト一覧](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.ja.md)へ。いずれも開発・実験中です。
+| 変換の途中を見たい | [Tint*](https://tint.hokutaka.dev/) でコードと中間表現を見比べる |
+| 同じ結果になるか確かめたい | [作例を6経路で照合する](https://github.com/Cerune-Lang/.github/blob/main/docs/workflows.ja.md#verify) |
+| Cerune で作ったものを動かしたい | [RPG](https://github.com/Cerune-Lang/stelle)・[Git 管理](https://github.com/Cerune-Lang/Repolarium)・[仮想 CPU](https://github.com/Cerune-Lang/Cisa) |

@@ -1,0 +1,13 @@
+flowchart LR
+    accTitle: LiseOSの起動と2通りのリンク
+    src["LiseOS<br/>kernel/main.ceru"] --> c("object-builder<br/>+ Cerune")
+    c --> obj[["ELF64<br/>kernel.o"]]
+    obj -->|通常ビルド| lld("ld.lld")
+    obj -.->|実験| sym("Symnexa")
+    lld --> k["liseos.elf"]
+    sym -.-> k
+    k --> q("Limine<br/>+ QEMU")
+    classDef compiler fill:#dceffd,stroke:#81b7db,color:#143e65
+    classDef test fill:#e0f7ef,stroke:#67b4a2,color:#144842
+    class c,lld,q compiler
+    class sym test

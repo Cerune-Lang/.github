@@ -1,0 +1,19 @@
+flowchart LR
+    accTitle: Cerune-Lang の公開リポジトリ
+    core(("Cerune"))
+    core --- write("編集と観測") --- editor["Cerune-vscode · Tint-St"]
+    core --- verify("実行と検証") --- tests["Paletta · Luve · Parallax · Fracta"]
+    core --- native("機械語とOS") --- system["Sashimi · Symnexa · LiseOS"]
+    core --- math("計算と実験") --- labs["Quantelia · Nerune · Cisa"]
+    core --- app("アプリとゲーム") --- programs["Repolarium · stelle · Tarot"]
+    core --- start("案内と導入") --- guides[".github · website · setup-cerune"]
+
+    classDef main fill:#124875,stroke:#124875,color:#fff,font-size:23px,font-weight:bold
+    classDef group fill:#e1f2ff,stroke:#9ec6e5,color:#133f68,font-weight:bold
+    classDef applied fill:#d8f5ed,stroke:#8acfc0,color:#124d50,font-weight:bold
+    classDef projects fill:#fff,stroke:#b6d0e3,color:#153955
+    class core main
+    class write,verify,native group
+    class math,app,start applied
+    class editor,tests,system,labs,programs,guides projects
+    linkStyle default stroke:#739fbe,stroke-width:1.7px
