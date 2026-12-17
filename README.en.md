@@ -4,8 +4,6 @@
 
 [Projects and commands](docs/projects.en.md) · [Development workflows](docs/workflows.en.md) · [Contributing](translations/CONTRIBUTING.en.md) · [Report a vulnerability](translations/SECURITY.en.md)
 
-![Public repositories grouped by task](docs/diagrams/projects.en.png)
-
 ## Update the guides
 
 The [organization profile](profile/README.en.md) lives in `profile/`. Add new public repositories to both languages of `docs/projects.*.md` and `docs/diagrams/projects.*.mmd`. Include a concrete example of how to use the project. Update `docs/workflows.*.md` and the relevant diagrams when files or call sequences change.

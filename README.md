@@ -4,8 +4,6 @@
 
 [全プロジェクトの役割と試し方](docs/projects.ja.md) · [連携図と開発手順](docs/workflows.ja.md) · [参加方法](CONTRIBUTING.md) · [脆弱性の報告](SECURITY.md)
 
-![Cerune と公開プロジェクトを用途別にたどる全体図](docs/diagrams/projects.ja.png)
-
 ## 案内を更新する
 
 [Organization のトップ](profile/README.md)は `profile/` にあります。公開リポジトリが増えたら、日英の `docs/projects.*.md` と `docs/diagrams/projects.*.mmd` に名前を加え、実際の使い方を表に書きます。受け渡すファイルや呼出し順を変えたときは `docs/workflows.*.md` と対応する図も更新します。

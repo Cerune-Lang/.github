@@ -4,6 +4,8 @@
 
 Open a project by name for its tools and setup instructions. Run the commands from that repository's root. Substitute your compiler's path for the example path.
 
+![Public repositories grouped by task](diagrams/projects.en.png)
+
 ## Language, editing and inspection
 
 | Repository | Purpose | Try it or test a change |
