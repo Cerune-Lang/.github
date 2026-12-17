@@ -1,0 +1,15 @@
+flowchart LR
+    accTitle: Follow the manuals and verification records
+    doc["Cerune / docs"] -->|Specs and examples| site("website")
+    doc -->|Local manuals| mcp("Luve")
+    Cisa["Cisa"] -->|cpu.ceru| harness("Paletta")
+    harness -->|Run record| mcp
+    os["LiseOS"] -->|Boot report| mcp
+    site -->|Web| user(["Reader"])
+    mcp -->|MCP| user
+    classDef handoff fill:#dff3ff,stroke:#6da9d7,color:#103b65
+    classDef enduser fill:#124875,stroke:#124875,color:#fff,font-weight:bold
+    classDef tools fill:#daf5ee,stroke:#79bca8,color:#143f46
+    class harness tools
+    class site,mcp handoff
+    class user enduser

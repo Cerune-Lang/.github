@@ -1,0 +1,24 @@
+sequenceDiagram
+    accTitle: 配列の作例で停止位置を確かめる
+    participant U as MCPクライアント
+    participant L as Luve
+    participant P as Paletta
+    participant C as Cerune
+    U->>L: paletta_verify (array)
+    L->>P: 登録済みの作例名
+    P->>C: コンパイラの照合
+    C-->>P: SHA-256
+    rect rgb(226, 242, 255)
+        P->>C: HIR · MIR · SSA · VM
+        C-->>P: 各経路の出力と診断
+    end
+    rect rgb(219, 246, 237)
+        loop 保存IR → 保存VM
+            P->>C: build
+            C-->>P: 保存データ
+            P->>C: run-image
+            C-->>P: 出力・診断・終了値
+        end
+    end
+    P-->>L: 6経路の照合結果
+    L-->>U: 合否・バイト数・停止位置

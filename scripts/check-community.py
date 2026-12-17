@@ -1,4 +1,4 @@
-"""Check the two project lists, policy translations and shared issue forms."""
+"""Check the project lists, diagrams, policy translations and shared issue forms."""
 
 from collections import Counter
 from pathlib import Path
@@ -8,11 +8,31 @@ import sys
 import yaml
 
 
+def check_diagrams(lang, public):
+    root = Path("docs/diagrams")
+    overview = (root / f"projects.{lang}.mmd").read_text(encoding="utf-8")
+    for name in public:
+        if not re.search(rf"(?<![\w.-]){re.escape(name)}(?![\w.-])", overview):
+            raise ValueError(f"Missing {name} in projects.{lang}.mmd")
+    for chart in ("projects", "records", "verification", "native"):
+        stem = f"{chart}.{lang}"
+        source = root / f"{stem}.mmd"
+        image = root / f"{stem}.png"
+        if not source.read_text(encoding="utf-8").strip():
+            raise ValueError(f"Empty diagram: {source}")
+        if not image.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"):
+            raise ValueError(f"Expected PNG: {image}")
+        guide = f"README{'.en' if lang == 'en' else ''}.md" if chart == "projects" else f"docs/workflows.{lang}.md"
+        if image.name not in Path(guide).read_text(encoding="utf-8"):
+            raise ValueError(f"Missing {image.name} in {guide}")
+
+
 def check(projects):
-    public = set(projects.splitlines()) - {".github"}
+    public = set(projects.splitlines())
     if not public:
         raise ValueError("Expected the public Cerune-Lang repository names")
     for lang in ("ja", "en"):
+        check_diagrams(lang, public)
         path = Path(f"docs/projects.{lang}.md")
         names = re.findall(r"\]\(https://github\.com/Cerune-Lang/([\w.-]+)\)", path.read_text(encoding="utf-8"))
         counts = Counter(names)
@@ -29,7 +49,7 @@ def check(projects):
         ids = [f["id"] for f in data["body"] if f["type"] != "markdown"]
         if not ids or len(ids) != len(set(ids)):
             raise ValueError(f"{form}: expected unique form field IDs")
-    print(f"Checked {len(public)} projects, four policy pairs and two issue forms")
+    print(f"Checked {len(public)} projects, eight diagrams, four policy pairs and two issue forms")
 
 
 if __name__ == "__main__":

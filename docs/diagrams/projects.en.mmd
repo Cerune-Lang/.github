@@ -1,0 +1,19 @@
+flowchart LR
+    accTitle: Public Cerune-Lang repositories
+    core(("Cerune"))
+    core --- write("Edit and inspect") --- editor["Cerune-vscode · Tint-St"]
+    core --- verify("Run and verify") --- tests["Paletta · Luve · Parallax · Fracta"]
+    core --- native("Native code and OS") --- system["Sashimi · Symnexa · LiseOS"]
+    core --- math("Compute and simulate") --- labs["Quantelia · Nerune · Cisa"]
+    core --- app("Apps and games") --- programs["Repolarium · stelle · Tarot"]
+    core --- start("Guides and setup") --- guides[".github · website · setup-cerune"]
+
+    classDef main fill:#124875,stroke:#124875,color:#fff,font-size:23px,font-weight:bold
+    classDef group fill:#e1f2ff,stroke:#9ec6e5,color:#133f68,font-weight:bold
+    classDef applied fill:#d8f5ed,stroke:#8acfc0,color:#124d50,font-weight:bold
+    classDef projects fill:#fff,stroke:#b6d0e3,color:#153955
+    class core main
+    class write,verify,native group
+    class math,app,start applied
+    class editor,tests,system,labs,programs,guides projects
+    linkStyle default stroke:#739fbe,stroke-width:1.7px

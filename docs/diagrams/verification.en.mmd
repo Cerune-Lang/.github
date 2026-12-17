@@ -1,0 +1,24 @@
+sequenceDiagram
+    accTitle: Checking the stop site in the array example
+    participant U as MCP client
+    participant L as Luve
+    participant P as Paletta
+    participant C as Cerune
+    U->>L: paletta_verify (array)
+    L->>P: Approved case name
+    P->>C: Check compiler digest
+    C-->>P: SHA-256
+    rect rgb(226, 242, 255)
+        P->>C: HIR · MIR · SSA · VM
+        C-->>P: Outputs and diagnostics
+    end
+    rect rgb(219, 246, 237)
+        loop Saved IR, then saved VM
+            P->>C: build
+            C-->>P: Program image
+            P->>C: run-image
+            C-->>P: Output, diagnostic, exit code
+        end
+    end
+    P-->>L: Verdict for six routes
+    L-->>U: Verdict, byte count, stop site

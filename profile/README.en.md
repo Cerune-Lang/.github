@@ -1,23 +1,15 @@
-<div align="center">
-
 # Cerune
 
 [日本語](https://github.com/Cerune-Lang/.github/blob/main/profile/README.md) | English
 
-Cerune is an experimental programming language that makes IR, MIR, SSA, and generated code inspectable. This organization also hosts developer tools and programs written in Cerune.
+Cerune is a programming language for tracing a source expression through compilation and execution.
 
-[Language README](https://github.com/Cerune-Lang/Cerune) · [Documentation website](https://cerune.hokutaka.dev/) · [All projects](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.en.md)
+[Compiler](https://github.com/Cerune-Lang/Cerune) · [Website](https://cerune.hokutaka.dev/en/) · [Project guide](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.en.md) · [Development workflows](https://github.com/Cerune-Lang/.github/blob/main/docs/workflows.en.md)
 
-</div>
+[![Public repositories grouped by task. Open the diagram for the project table.](https://raw.githubusercontent.com/Cerune-Lang/.github/main/docs/diagrams/projects.en.png)](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.en.md)
 
-## Main repositories
-
-| Project | Description |
+| Goal | Start here |
 | --- | --- |
-| [Cerune](https://github.com/Cerune-Lang/Cerune) | Language, compiler and HIR/MIR/SSA/VM execution |
-| [Tint*](https://github.com/Cerune-Lang/Tint-St) | App for viewing and comparing compiler output |
-| [Sashimi](https://github.com/Cerune-Lang/Sashimi) | x86-64 assembler and ELF/COFF object generation |
-| [LiseOS](https://github.com/Cerune-Lang/LiseOS) | x86-64/QEMU boot experiments with a Cerune kernel |
-| [Cerune Language Support](https://github.com/Cerune-Lang/Cerune-vscode) | VS Code syntax highlighting and snippets |
-
-See the [project list](https://github.com/Cerune-Lang/.github/blob/main/docs/projects.en.md) for Cisa, Nerune, Quantelia, and others. These projects are under active experimentation and development.
+| Inspect compilation | Compare code and intermediate representations in [Tint*](https://tint.hokutaka.dev/). |
+| Check the results | [Compare one example on six routes](https://github.com/Cerune-Lang/.github/blob/main/docs/workflows.en.md#verify). |
+| Try an application | Explore an [RPG](https://github.com/Cerune-Lang/stelle), a [Git tool](https://github.com/Cerune-Lang/Repolarium) or a [virtual CPU](https://github.com/Cerune-Lang/Cisa). |
