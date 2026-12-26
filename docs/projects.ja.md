@@ -44,6 +44,7 @@
 
 | リポジトリ | 役割 | 試し方・開発時の確認 |
 | --- | --- | --- |
+| [Cordette](https://github.com/Cerune-Lang/Cordette) | Discord のリマインダーを予約し、[Cerune ライブラリ](https://github.com/Cerune-Lang/Cordette/tree/main/packages/discord)で投稿先と通知を確認 | Cerune 0.12.0 で `cerune project run sample --manifest Cerune.toml --allow-read .` を実行。Bot の登録前に試せる |
 | [Repolarium](https://github.com/Cerune-Lang/Repolarium) | 複数の Git 作業ディレクトリを読み、Git CLI と libgit2 の結果を照合 | `git.windows.example.json` を参考にテスト用の作業先を登録。`node tests/check.cjs` で検査 |
 | [stelle](https://github.com/Cerune-Lang/stelle) | Cerune で書いた RPG。入力に応じて地図や物語が変化 | `cerune run src/main.ceru` で遊び、`python3 scripts/check_browser.py --binary cerune` でブラウザ版を検査 |
 | [Tarot](https://github.com/Cerune-Lang/Tarot) | カードを引く処理を Web 版と Windows 版で利用 | Web 版は `scripts/build-data.ps1` と `scripts/build-wasm.ps1` を実行し、`npm test` で検査 |
