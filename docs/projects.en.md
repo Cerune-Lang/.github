@@ -44,6 +44,7 @@ Open a project by name for its tools and setup instructions. Run the commands fr
 
 | Repository | Purpose | Try it or test a change |
 | --- | --- | --- |
+| [Cordette](https://github.com/Cerune-Lang/Cordette) | Schedule Discord reminders and check channels and mentions with a [Cerune library](https://github.com/Cerune-Lang/Cordette/blob/main/packages/discord/README.en.md) | Run `cerune project run sample --manifest Cerune.toml --allow-read .` with Cerune 0.12.0. The sample works without a bot account. |
 | [Repolarium](https://github.com/Cerune-Lang/Repolarium) | Inspect multiple Git worktrees and compare Git CLI with libgit2 | Register a test worktree using `git.windows.example.json` as a guide. Run `node tests/check.cjs`. |
 | [stelle](https://github.com/Cerune-Lang/stelle) | Play an RPG whose map and story respond to input | Play with `cerune run src/main.ceru`. Test the browser version with `python3 scripts/check_browser.py --binary cerune`. |
 | [Tarot](https://github.com/Cerune-Lang/Tarot) | Draw cards in the web and Windows apps | For the web version run `scripts/build-data.ps1` and `scripts/build-wasm.ps1`, then `npm test`. |
